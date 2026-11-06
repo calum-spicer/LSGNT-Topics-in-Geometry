@@ -78,7 +78,7 @@
 
 <tr><td>6/11/26</td><td>Symplectic geometry<br>&nbsp;<br>
 <a href="https://www.homepages.ucl.ac.uk/~ucaheps/topics/symplecticmoment25.pdf">Notes with exercises</a>
- </td><td>Yanki Lekili</td> <td>Abhi Mummaneni</td> <td>Oliver Sokvari</td> </tr>
+ </td><td>Kyler Siegel</td> <td>Abhi Mummaneni</td> <td>Oliver Sokvari</td> </tr>
 
 <tr><td>13/11/26</td><td>Morse theory
 <br>&nbsp;<br>
