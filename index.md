@@ -84,7 +84,7 @@
 <br>&nbsp;<br>
 <a href="https://www.homepages.ucl.ac.uk/~ucaheps/topics/exercises_Morse_theory_25.pdf">Exercises</a> |
 <a href="https://www.homepages.ucl.ac.uk/~ucaheps/topics/Morse%20Theory%20Oct%202021.pdf">Old notes with exercises</a> | <a href="https://www.homepages.ucl.ac.uk/~ucaheps/topics/Morse.pdf">More old notes with exercises</a>
- </td><td>Kyler Siegel</td> <td>Nikita Handel</td> <td>Oliver Seaman</td> </tr>
+ </td><td>Yanki Lekili</td> <td>Nikita Handel</td> <td>Oliver Seaman</td> </tr>
 
 
 <tr><td>20/11/26</td><td>Minimal surfaces<br>&nbsp;<br>
