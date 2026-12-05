@@ -108,11 +108,6 @@
 
 
 
-<tr><td>11/12/26</td><td>3-manifolds<br>&nbsp;<br>
-<a>Exercises</a>
-
- </td><td>Mehdi Yazdi</td> <td> </td> <td> </td> </tr>
-
 
 </tbody></table>
 
