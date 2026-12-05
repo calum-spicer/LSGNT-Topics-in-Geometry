@@ -101,6 +101,7 @@
  </td><td>Olivier de Gaay Fortman</td> <td>Alex Pawelko</td> <td>Edward Young</td> </tr>
 
 <tr><td>4/12/26</td><td>Ordinary Double Points<br>&nbsp;<br>
+  </a><a href="ODP_without_pauses.pdf">Slides/Exercises</a> 
  </td><td>Richard Thomas</td> <td>Songchen Liu</td> <td>Zhengyang Cui</td> </tr>
 
 
